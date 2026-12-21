@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>Amira Nour | UGC Creator Portfolio</title>
+  <meta name="description" content="Amira Nour: UGC creator for curly hair care, beauty and lifestyle brands. Portfolio, brand collaborations and services.">
+  <meta property="og:title" content="Amira Nour | UGC Creator Portfolio"><meta property="og:type" content="website"><meta property="og:image" content="images/hero.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Josefin+Sans:wght@400;600&family=Lora:wght@400;600&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/intro.css">
+  <script src="js/gate.js"></script>
+</head>
+<body>
+  <div class="bgword" aria-hidden="true"><div class="bgrow r1"><div class="track" data-w="Amira"></div></div><div class="bgrow r2 rev"><div class="track" data-w="AMIRA"></div></div><div class="bgrow r3"><div class="track" data-w="Amira"></div></div></div>
+  <div class="intro" id="intro"></div>
+  <nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#videos" data-nav="videos">Videography</a><a href="#photos">Photography</a><a href="#brand-section">Brands</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+
+  <section id="home" class="wrap hero">
+    <div class="ht rv">
+      <h1><span class="big">UGC by</span><span class="script" data-site="firstName"></span></h1>
+      <p class="kicker">CONTENT CREATOR PORTFOLIO</p>
+      <p class="lead" data-site="intro"></p>
+      <div class="icons"><a data-link="email" aria-label="Email"><span data-icon="mail"></span></a><a data-link="instagram" aria-label="Instagram" target="_blank" rel="noopener"><span data-icon="instagram"></span></a><a data-link="tiktok" aria-label="TikTok" target="_blank" rel="noopener"><span data-icon="tiktok"></span></a></div>
+    </div>
+    <div class="torn rv"><img src="images/hero.jpg" alt="Amira Nour"></div>
+  </section>
+
+  <section id="about" class="wrap">
+    <div class="duo rv">
+      <div><h2>About me</h2><ul id="about-list"></ul></div>
+      <div class="tri"><img src="images/gallery-1.jpg" alt="Rainbow knit" loading="lazy"><img src="images/gallery-2.jpg" alt="Cozy corner" loading="lazy"><img src="images/gallery-3.jpg" alt="Soft light" loading="lazy"></div>
+    </div>
+    <div class="duo rev rv">
+      <div class="tri"><img src="images/gallery-4.jpg" alt="Denim moment" loading="lazy"><img src="images/gallery-5.jpg" alt="Palm light" loading="lazy"><img src="images/gallery-6.jpg" alt="Red blazer" loading="lazy"></div>
+      <div class="why"><h2>Why UGC<br>by <span data-site="firstName"></span>?</h2><div id="why-text"></div></div>
+    </div>
+  </section>
+
+  <section id="videos" class="wrap">
+    <div class="vrow rv" data-row="hair"><h2 class="ctr">Video Examples<span class="sc">Curly Hair &amp; Beauty</span></h2><div class="phones"></div></div>
+    <div class="vrow rv" data-row="life"><h2 class="ctr">Video Examples<span class="sc">Lifestyle</span></h2><div class="phones"></div></div>
+  </section>
+
+  <section id="photos" class="wrap rv">
+    <div class="pol-top"><div class="p-head"><h2>Photography</h2><p>Bright, natural photography created to complement your social channels, website and advertising.</p></div><div class="polas" id="pol-top"></div></div>
+    <div class="pol-bot"><div class="polas" id="pol-bot"></div></div>
+  </section>
+
+  <section id="brand-section" class="wrap rv">
+    <h2 class="ctr">Brands<span class="sc">I’ve worked with</span></h2>
+    <div class="brands" id="brands"></div>
+  </section>
+
+  <section id="services" class="wrap svc">
+    <div class="rv"><h2>Services<span class="sc">Available</span></h2><ul id="svc-list"></ul><p class="pill">Rates available on request<br>Monthly packages available</p></div>
+    <div class="rv"><h2>Process<span class="sc">Outline</span></h2><ol id="steps"></ol></div>
+  </section>
+
+  <section id="contact" class="wrap rv">
+    <h2>Let’s Work<span class="sc">Together</span></h2>
+    <div class="conn">
+      <img class="portrait" src="images/framed.jpg" alt="Amira Nour" loading="lazy">
+      <div>
+        <p class="big-p">To book one of my packages or discuss any requirements, please get in touch via email or any of my social media handles.</p>
+        <p data-link-line="email"><b>Email me:</b> <a data-link="email" data-handle="email"></a><br><small>Available to discuss further via phone or video call!</small></p>
+        <p data-site-line="location"><b>Location:</b><br><span data-site="location"></span></p>
+        <div class="socials"><a data-link="instagram" target="_blank" rel="noopener"><span data-icon="instagram"></span><i data-handle="instagram"></i></a><a data-link="tiktok" target="_blank" rel="noopener"><span data-icon="tiktok"></span><i data-handle="tiktok"></i></a></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>© 2026 Amira Nour <button id="replay-intro" class="replay" type="button">↺ Replay intro</button></footer>
+  <noscript><p style="text-align:center;padding:2rem">Please enable JavaScript to view this portfolio.</p></noscript>
+  <script src="js/config.js"></script><script src="js/site.js"></script><script src="js/intro.js"></script><script src="js/fields.js"></script><script src="js/content.js"></script>
+<script>if(/^https?:/.test(location.protocol)&&self===top)fetch("/api/ping").then(function(r){return r.text()}).then(function(t){if(t!=="ok")return;var a=document.createElement("a");a.href="admin.html";a.textContent="✎ Edit this site";a.style.cssText="position:fixed;right:16px;bottom:16px;z-index:50;background:#2b1b13;color:#fff;padding:10px 16px;border-radius:999px;font:600 14px system-ui;text-decoration:none";document.body.append(a)}).catch(function(){})</script>
+</body>
+</html>
